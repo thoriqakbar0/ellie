@@ -1,0 +1,73 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #eef2ff;
+  color: #172033;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+
+main {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background: radial-gradient(circle at top, #dbeafe 0, #eef2ff 45%, #f8fafc 100%);
+}
+
+.card {
+  width: min(56rem, 100%);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 2rem 5rem rgba(30, 64, 175, 0.14);
+}
+
+h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 6vw, 3.25rem); text-align: center; }
+h2 { margin-top: 2rem; font-size: 1.4rem; }
+
+.orb-panel {
+  display: grid;
+  min-height: 15rem;
+  place-items: center;
+  border-radius: 1.5rem;
+  background: linear-gradient(120deg, #60a5fa, #a855f7, #67e8f9);
+  overflow: hidden;
+}
+
+.controls { display: grid; gap: 1rem; margin-top: 1.5rem; }
+label { display: grid; gap: 0.5rem; font-weight: 700; }
+input { width: 100%; padding: 0.9rem 1rem; border: 1px solid #cbd5e1; border-radius: 0.8rem; background: #fff; color: #172033; }
+fieldset { display: flex; gap: 0.75rem; border: 0; padding: 0; }
+legend { margin-bottom: 0.6rem; font-weight: 700; }
+
+button {
+  min-height: 3rem;
+  padding: 0.75rem 1.1rem;
+  border: 0;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  font-weight: 750;
+}
+
+button:disabled { cursor: not-allowed; opacity: 0.6; }
+fieldset button { color: #334155; background: #e2e8f0; }
+fieldset button.selected { color: #fff; background: #2563eb; }
+.primary { color: #fff; background: #2563eb; }
+.danger { color: #fff; background: #dc2626; }
+.status { margin: 0; text-align: center; color: #475569; }
+.notice { margin-top: 2rem; text-align: center; color: #475569; }
+.faq { margin-top: 2rem; }
+dt { margin-top: 1rem; font-weight: 800; }
+dd { margin: 0.35rem 0 0; color: #475569; }
+
+@media (prefers-color-scheme: dark) {
+  :root { background: #020617; color: #e2e8f0; }
+  main { background: radial-gradient(circle at top, #172554 0, #0f172a 50%, #020617 100%); }
+  .card { background: rgba(15, 23, 42, 0.92); border-color: #334155; }
+  input { background: #0f172a; color: #e2e8f0; border-color: #475569; }
+  .status, .notice, dd { color: #cbd5e1; }
+}
+
