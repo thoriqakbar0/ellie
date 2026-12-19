@@ -1,8 +1,8 @@
 # Ellie
 
-Ellie is an experimental bilingual AI voice companion for English and Korean conversations.
+We lost the Git repository for Ellie. We did still have a copy of the app on Cloudflare Pages. That last deployment is what we’ve had to work from in putting this repository back together.
 
-Thoriq, Haikal, and Ka-yong (김가영) created the original project in 2024. This repository reconstructs its source from the final Cloudflare Pages deployment after the original Git repository became unavailable.
+There were three of us working on Ellie in 2024, Thoriq, Haikal and Ka-yong (김가영). We wanted to try talking to an AI on a voice call. You’ve got a choice of English or Korean. There’s a separate assistant for each, which accounts for two of the three IDs you’ll need below.
 
 ## Run locally
 
@@ -12,17 +12,17 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`, allow microphone access, choose a language, and start a call.
+I’d fill in `.env.local` before trying the first call. Once the server’s running, go to `http://localhost:3000`, pick a language and start a call. You’ll need to let the browser use your microphone.
 
 ## Configuration
 
-Ellie uses public Vapi client identifiers:
+These are the three public values to get from Vapi.
 
 - `NEXT_PUBLIC_VAPI_PUBLIC_KEY`
 - `NEXT_PUBLIC_VAPI_ENGLISH_ASSISTANT_ID`
 - `NEXT_PUBLIC_VAPI_KOREAN_ASSISTANT_ID`
 
-Do not add private provider keys to browser variables or Git.
+Anything you put here is visible in the browser. Please keep private provider keys out of here and out of Git.
 
 ## Safety
 
